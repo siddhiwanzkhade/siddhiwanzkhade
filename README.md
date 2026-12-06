@@ -39,7 +39,7 @@ A multi-agent system where specialized agents for complaints, orders, images, an
 #### Python · LangGraph · LangChain · RAG · Pinecone · Pydantic · Multimodal AI
 
 ### 🌊 [Stress-Testing Windowed Stream Joins | Real-Time Data Under Real-World Failures](https://github.com/siddhiwanzkhade/Stress-Testing-Windowed-Stream-Joins)
-A streaming systems study that joins live order and payment streams while injecting late arrivals, traffic bursts, and skewed keys together, measuring whether these failures add up or compound when they hit at the same time.
+A streaming systems study that joins live taxi pickup and taxi fare streams while injecting late arrivals, traffic bursts, and skewed keys together, measuring whether these failures add up or compound when they hit at the same time.
 
 #### Apache Kafka · Spark Structured Streaming · Python
 
